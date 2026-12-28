@@ -4,6 +4,18 @@ A research toolkit developed by Ravi Bajaj with AI-assisted implementation durin
 
 **This public release contains the application code, regression tests, and synthetic examples. It does not contain the class's licensed readings, course discussions, private indexes, saved conversations, or API keys.** It is not an official JHU product, a hosted ChatGPT Custom GPT, or a certified safety monitor.
 
+### Evidence integrity in assurance reviews
+
+Can a persuasive safety claim outrun its evidence? The reviewer checks
+claims against retrieved material and records a decision independently of
+an optional model judge. A useful regression pair is a complete offline
+replay proposal versus one whose safeguards contain exceptions. Passing the
+text review does not validate the underlying controller.
+
+[Decision rules](assured_rag/decision.py) ·
+[Positive and negative controls](tests/test_assured_rag.py) ·
+[Example of the separate flight evidence](https://github.com/rbajaj5/delay-aware-runtime-assurance-lab/tree/main/case_studies/command_integrity)
+
 ## Videos: The Companion Simulation Project
 
 See the research applications alongside this literature toolkit. **These are companion simulation demonstrations, not recordings of the RAG or evidence that it controlled or validated the systems.** Click a preview to open/download its MP4.
